@@ -1,0 +1,78 @@
+{
+  "topic_id": "blockbuster-rejects-netflix",
+  "category": "WHAT FAILED",
+  "hook": "They passed on buying Netflix for $50 million",
+  "subhook": "In 2000, Blockbuster had the chance to buy its future. It said no.",
+  "slides": [
+    {
+      "heading": "The king of Friday nights",
+      "body": "By 2000, Blockbuster ruled home entertainment, with thousands of rental stores across America. Families queued for new releases on VHS and DVD, and late fees quietly became a major source of the company's revenue."
+    },
+    {
+      "heading": "A tiny startup knocks",
+      "body": "Netflix was then a loss-making DVD-by-mail service. Founders Reed Hastings and Marc Randolph flew to Dallas and offered to sell the company to Blockbuster for $50 million and run its online business."
+    },
+    {
+      "heading": "The meeting that went nowhere",
+      "body": "Blockbuster's leadership saw Netflix as a small niche business. Randolph later recalled that CEO John Antioco seemed to be struggling not to laugh. The offer was turned down, and the founders went home to keep building."
+    },
+    {
+      "heading": "A late, half-hearted fight",
+      "body": "In 2004, Antioco launched Blockbuster Online and announced the end of late fees, but the moves were costly and opposed by activist investor Carl Icahn. After Antioco left in 2007, much of that strategy was reversed."
+    },
+    {
+      "heading": "Why it failed",
+      "body": "Blockbuster protected the profits it already had instead of the customers it could win. Its stores and late fees were exactly what Netflix was built to beat. In 2010, Blockbuster filed for bankruptcy."
+    }
+  ],
+  "stat": {
+    "value": "$50M",
+    "label": "The price Netflix's founders offered to sell their company for in 2000"
+  },
+  "timeline": [
+    {
+      "year": "1985",
+      "event": "First Blockbuster store opens in Dallas"
+    },
+    {
+      "year": "1997",
+      "event": "Netflix founded as DVD-by-mail service"
+    },
+    {
+      "year": "2000",
+      "event": "Blockbuster turns down $50 million offer"
+    },
+    {
+      "year": "2007",
+      "event": "Netflix launches online streaming"
+    },
+    {
+      "year": "2010",
+      "event": "Blockbuster files for bankruptcy"
+    }
+  ],
+  "image_prompt": "A dimly lit video rental store aisle around the year 2000, long shelves of unlabelled plastic tape and DVD cases, worn carpet, fluorescent tubes flickering overhead, a lone empty return slot at the counter, rain-streaked window showing a quiet night street outside, nostalgic and slightly melancholic mood, warm and cool light mixing, no people, no text or signage.",
+  "lesson": "Never let the profits of today blind you to the customers of tomorrow.",
+  "caption": "In 2000, two founders walked into Blockbuster's Dallas office and offered to sell their struggling startup for $50 million. Blockbuster said no. That startup was Netflix. Blockbuster was not foolish. It was hugely profitable, and late fees were a big part of that. Embracing a mail-order and online model meant attacking its own cash machine. When it finally tried, investors pushed back and the strategy was abandoned. Ten years later, Blockbuster was bankrupt and Netflix was redefining entertainment. The hardest disruption to see is the one that threatens what is working right now. Which company today do you think is making its own Blockbuster mistake?",
+  "hashtags": [
+    "businesshistory",
+    "leadership",
+    "blockbuster",
+    "netflix",
+    "disruption",
+    "startupstories",
+    "businesslessons",
+    "strategy",
+    "innovation",
+    "entrepreneurship",
+    "casestudy",
+    "corporatehistory",
+    "management",
+    "failurestories"
+  ],
+  "sources": [
+    "Marc Randolph, 'That Will Never Work' (2019)",
+    "Gina Keating, 'Netflixed: The Epic Battle for America's Eyeballs' (2012)",
+    "John Antioco, 'How I Did It: Blockbuster's Former CEO on Sparring with an Activist Shareholder', Harvard Business Review (2011)"
+  ]
+}

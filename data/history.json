@@ -5,5 +5,12 @@
     "hook": "A bicycle and a backyard beat a global giant",
     "media_id": "18079849790607405",
     "dry_run": false
+  },
+  {
+    "date": "2026-12-04",
+    "topic_id": "blockbuster-rejects-netflix",
+    "hook": "They passed on buying Netflix for $50 million",
+    "media_id": "18110238589983216",
+    "dry_run": false
   }
 ]
