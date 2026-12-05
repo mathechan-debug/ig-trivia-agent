@@ -1,0 +1,78 @@
+{
+  "topic_id": "reliance-jio-free-data-gamble",
+  "category": "WHAT WORKED",
+  "hook": "How free data rewired India's phones",
+  "subhook": "Reliance Jio gave away its service and rewrote Indian telecom.",
+  "slides": [
+    {
+      "heading": "An expensive, slow market",
+      "body": "In the mid-2010s, mobile data in India was costly and patchy. Most people rationed a tiny monthly data pack. Voice calls were the real business, and a few big incumbents dominated."
+    },
+    {
+      "heading": "A quiet spectrum bet",
+      "body": "In 2010, Reliance Industries bought Infotel Broadband, the only winner of broadband wireless spectrum across all 22 Indian circles. For six years it built a 4G-only network, while incumbents ran older 2G and 3G networks and added 4G on top."
+    },
+    {
+      "heading": "The audacious launch offer",
+      "body": "In September 2016, Jio launched with free voice calls for life and free data during a welcome period, later extended into 2017. Queues formed outside shops as millions rushed for SIM cards."
+    },
+    {
+      "heading": "Rivals scrambled to respond",
+      "body": "Incumbents were forced to slash prices. Revenues across the industry shrank, smaller players exited, and Vodafone and Idea merged in 2018 to survive the price war Jio had started."
+    },
+    {
+      "heading": "Why the bet paid off",
+      "body": "Jio aimed for scale before profit. Cheap data turned India into one of the world's largest consumers of mobile data. That vast user base later attracted billions in investment from global tech giants."
+    }
+  ],
+  "stat": {
+    "value": "170 days",
+    "label": "Time Jio took to reach 100 million subscribers after launch"
+  },
+  "timeline": [
+    {
+      "year": "2010",
+      "event": "Reliance acquires Infotel Broadband with 4G spectrum"
+    },
+    {
+      "year": "2016",
+      "event": "Jio launches with free calls and data"
+    },
+    {
+      "year": "2017",
+      "event": "Jio crosses 100 million subscribers"
+    },
+    {
+      "year": "2018",
+      "event": "Vodafone and Idea complete their merger"
+    },
+    {
+      "year": "2020",
+      "event": "Facebook invests in Jio Platforms"
+    }
+  ],
+  "image_prompt": "A narrow Indian market street at dusk, a tiny mobile recharge kiosk lit by a single bare bulb, stacks of plain SIM card envelopes on a glass counter, several smartphone screens glowing in the hands of anonymous figures seen from behind, warm humid air, scooters blurred in the background, hopeful buzzing mood, no signage or text.",
+  "lesson": "Sometimes the boldest strategy is to make the old business model irrelevant, not compete within it.",
+  "caption": "In 2016, India's telecom giants were making good money selling voice calls and costly data. Then Reliance Jio arrived with free calls and free data, after quietly spending years building a 4G-only network. Within 170 days it had 100 million subscribers. Rivals slashed prices, some exited, and two big players merged to survive. Critics called it reckless cash-burning. But Jio was buying something more valuable than early profits: scale, habits and a place in hundreds of millions of daily lives. Was this brilliant strategy or an unfair advantage only a deep-pocketed group could afford? Tell us what you think in the comments.",
+  "hashtags": [
+    "businesshistory",
+    "reliancejio",
+    "jio",
+    "indianbusiness",
+    "telecom",
+    "strategy",
+    "disruption",
+    "leadership",
+    "startupindia",
+    "businessstrategy",
+    "marketing",
+    "pricingstrategy",
+    "digitalindia",
+    "casestudy"
+  ],
+  "sources": [
+    "Reuters coverage of Reliance Jio's launch and subscriber milestones (2016-2017)",
+    "The Economic Times reporting on the Indian telecom price war and Vodafone Idea merger",
+    "Reliance Industries Limited annual reports and press releases"
+  ]
+}

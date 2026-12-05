@@ -12,5 +12,12 @@
     "hook": "They passed on buying Netflix for $50 million",
     "media_id": "18110238589983216",
     "dry_run": false
+  },
+  {
+    "date": "2026-12-05",
+    "topic_id": "reliance-jio-free-data-gamble",
+    "hook": "How free data rewired India's phones",
+    "media_id": "18102056687466757",
+    "dry_run": false
   }
 ]
