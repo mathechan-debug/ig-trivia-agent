@@ -1,0 +1,78 @@
+{
+  "topic_id": "kodak-buries-digital-camera",
+  "category": "WHAT FAILED",
+  "hook": "Kodak invented the digital camera. Then it hid it.",
+  "subhook": "How a 1975 prototype foretold the fall of a photography giant.",
+  "slides": [
+    {
+      "heading": "The king of film",
+      "body": "In the 1970s, Kodak dominated photography. It earned money not just on cameras but on every roll of film, every chemical and every print. Film was the cash machine, and its margins were famously rich."
+    },
+    {
+      "heading": "A toaster-sized surprise",
+      "body": "In 1975, a young Kodak engineer named Steve Sasson built the first digital camera. It weighed about 3.6 kg, captured 0.01-megapixel black-and-white images and took 23 seconds to save one to a cassette tape."
+    },
+    {
+      "heading": "Cute, but don't tell",
+      "body": "Sasson later recalled how managers reacted: 'That's cute, but don't tell anyone about it.' Digital photos needed no film, and film was where Kodak made its profits. The threat was treated as a curiosity."
+    },
+    {
+      "heading": "Half-steps, too slow",
+      "body": "Kodak did not ignore digital entirely. It held key patents and sold digital cameras. But it kept protecting film while rivals, and later smartphones, moved faster. Film demand collapsed through the 2000s."
+    },
+    {
+      "heading": "Beaten by its own idea",
+      "body": "In January 2012, Kodak filed for bankruptcy protection. The company that invented digital photography had been overtaken by it. It emerged in 2013 as a far smaller business."
+    }
+  ],
+  "stat": {
+    "value": "90%",
+    "label": "Kodak's share of US film sales in 1976"
+  },
+  "timeline": [
+    {
+      "year": "1888",
+      "event": "Eastman launches the first Kodak camera"
+    },
+    {
+      "year": "1975",
+      "event": "Steve Sasson builds first digital camera"
+    },
+    {
+      "year": "1978",
+      "event": "Kodak granted the digital camera patent"
+    },
+    {
+      "year": "2012",
+      "event": "Kodak files for bankruptcy protection"
+    },
+    {
+      "year": "2013",
+      "event": "Emerges from bankruptcy, much smaller"
+    }
+  ],
+  "image_prompt": "A cluttered 1970s corporate research lab at dusk, a bulky toaster-sized prototype camera on a workbench beside a cassette tape recorder, loose wires, plain unlabeled film canisters and a few printed landscape photographs scattered nearby, warm tungsten light, beige walls, a quiet and slightly melancholic mood, shot on grainy film, no people, no faces, no logos, no text or writing anywhere.",
+  "lesson": "If you don't disrupt your own cash cow, someone else will do it for you.",
+  "caption": "In 1975, a Kodak engineer built the world's first digital camera. It was clunky, slow and took 23 seconds to save a single black-and-white photo. But it worked. The problem was that it needed no film, and film was where Kodak made its fortune. So the company moved cautiously, protecting the business it had instead of building the one that was coming. Nearly four decades later, in 2012, Kodak filed for bankruptcy. The future had been sitting in its own lab all along. Is your organisation protecting something it should be replacing?",
+  "hashtags": [
+    "businesshistory",
+    "kodak",
+    "innovation",
+    "disruption",
+    "leadership",
+    "strategy",
+    "innovatorsdilemma",
+    "entrepreneurship",
+    "businesslessons",
+    "digitalcamera",
+    "corporatefailure",
+    "management",
+    "photographyhistory",
+    "techhistory"
+  ],
+  "sources": [
+    "The New York Times Lens Blog, 'Kodak's First Digital Moment' (2015), interview with Steve Sasson",
+    "BBC News, 'Eastman Kodak files for bankruptcy protection' (January 2012)",
+    "Harvard Business Review, 'Kodak's Downfall Wasn't About Technology' by Scott D. Anthony (2016)"
+  ]
+}
