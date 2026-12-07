@@ -1,0 +1,74 @@
+{
+  "topic_id": "apple-1997-turnaround-microsoft-deal",
+  "category": "WHAT WORKED",
+  "hook": "How Apple survived by taking its rival's money",
+  "subhook": "In 1997, Apple was losing badly. The rescue came from an unlikely place.",
+  "slides": [
+    {
+      "heading": "A company running out of time",
+      "body": "By 1997, Apple was bleeding cash. It lost over $1 billion that financial year, sold dozens of confusing Mac models and kept losing ground to Windows PCs. Many analysts openly predicted the company would not survive."
+    },
+    {
+      "heading": "The founder comes back",
+      "body": "Apple agreed to buy NeXT in late 1996 (completing the deal in early 1997) and brought co-founder Steve Jobs back. By mid-1997 he was effectively running the company. His first job was not to invent something new. It was to stop the bleeding."
+    },
+    {
+      "heading": "The deal nobody expected",
+      "body": "In August 1997, Apple announced that Microsoft would invest $150 million in non-voting Apple shares. Microsoft also committed to keep making Office for the Mac, and the two firms settled a long-running patent dispute."
+    },
+    {
+      "heading": "Cut, then focus",
+      "body": "Jobs slashed the sprawling product line down to a simple grid of four: consumer and professional, desktop and laptop. Projects that did not fit were killed. Engineers could finally pour their energy into fewer, better products."
+    },
+    {
+      "heading": "Why it worked",
+      "body": "The money mattered less than the message: Mac software would not disappear. That bought customers' confidence and time. The colourful iMac arrived in 1998, sold strongly, and set Apple on the road to the iPod and beyond."
+    }
+  ],
+  "stat": {
+    "value": "$150M",
+    "label": "Microsoft's 1997 investment that signalled Apple would survive"
+  },
+  "timeline": [
+    {
+      "year": "1996",
+      "event": "Apple agrees to buy NeXT"
+    },
+    {
+      "year": "1997",
+      "event": "Jobs returns; Microsoft invests $150 million"
+    },
+    {
+      "year": "1998",
+      "event": "Colourful iMac launches to strong sales"
+    },
+    {
+      "year": "2001",
+      "event": "Apple launches the iPod"
+    }
+  ],
+  "image_prompt": "A cluttered late-1990s office desk at dusk, a beige CRT computer monitor glowing softly, scattered floppy disks, a tangle of cables, a half-empty coffee mug and printed spreadsheets. Warm lamp light against blue window twilight, a quiet, tense mood of a company at a crossroads. No people, no logos, no text.",
+  "lesson": "When survival is at stake, swallow your pride, cut ruthlessly, and focus on fewer things.",
+  "caption": "In 1997, Apple had just lost over a billion dollars in a single year and many experts were writing its obituary. Then came one of the most surprising moments in tech history: its biggest rival, Microsoft, agreed to invest $150 million and keep Office alive on the Mac. Steve Jobs paired that lifeline with brutal focus, cutting the product range down to just four lines. A year later the iMac arrived, and the turnaround began. The lesson is not that the money saved Apple. It is that Jobs was willing to make peace with a rival and say no to almost everything. Would you take help from your fiercest competitor if your business depended on it?",
+  "hashtags": [
+    "businesshistory",
+    "leadership",
+    "apple",
+    "stevejobs",
+    "microsoft",
+    "turnaround",
+    "businessstrategy",
+    "entrepreneurship",
+    "startupindia",
+    "focus",
+    "techhistory",
+    "casestudy",
+    "businesslessons",
+    "management"
+  ],
+  "sources": [
+    "Walter Isaacson, 'Steve Jobs' (Simon & Schuster, 2011)",
+    "The New York Times, 'Microsoft to Invest $150 Million in Apple', August 1997",
+    "Apple Inc. Annual Report (Form 10-K), fiscal year 1997"
+  ]
+}

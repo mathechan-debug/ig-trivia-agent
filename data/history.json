@@ -26,5 +26,12 @@
     "hook": "Kodak invented the digital camera. Then it hid it.",
     "media_id": "17919152046515036",
     "dry_run": false
+  },
+  {
+    "date": "2026-12-07",
+    "topic_id": "apple-1997-turnaround-microsoft-deal",
+    "hook": "How Apple survived by taking its rival's money",
+    "media_id": "18276312499307045",
+    "dry_run": false
   }
 ]
