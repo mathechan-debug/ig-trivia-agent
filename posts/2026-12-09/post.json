@@ -1,0 +1,78 @@
+{
+  "topic_id": "tata-nano-cheapest-car-flop",
+  "category": "WHAT FAILED",
+  "hook": "The ₹1 lakh car India refused to love",
+  "subhook": "A brilliant engineering feat undone by one word: cheapest",
+  "slides": [
+    {
+      "heading": "A family on a scooter",
+      "body": "Ratan Tata often described seeing a family of four squeezed onto one scooter on a rainy Mumbai road. He wanted to give such families a safe, affordable car. His target price was just ₹1 lakh."
+    },
+    {
+      "heading": "The world's cheapest car",
+      "body": "In January 2008, Tata Motors unveiled the Nano at the Auto Expo in New Delhi. It made global headlines. Engineers cut costs everywhere: a rear engine, a single wiper, no power steering. The media called it 'the people's car'."
+    },
+    {
+      "heading": "Singur derails the plan",
+      "body": "Protests over land acquisition in Singur, West Bengal, forced Tata to abandon its nearly finished factory in October 2008. Production shifted to Sanand in Gujarat. Delays and extra costs piled up before the car properly reached buyers."
+    },
+    {
+      "heading": "The cheap tag backfires",
+      "body": "In India, a car is a status symbol. Families upgrading from scooters did not want to be seen in the 'cheapest car'. Reports of a few Nanos catching fire hurt its image further. Sales never came close to expectations."
+    },
+    {
+      "heading": "Why it really failed",
+      "body": "Ratan Tata later admitted that marketing it as the cheapest car was a mistake. The product was an engineering achievement, but its positioning ignored aspiration. Buyers wanted pride as well as a low price. Production had faded out by 2018."
+    }
+  ],
+  "stat": {
+    "value": "₹1 lakh",
+    "label": "The promised price that made the Nano famous, and then stigmatised"
+  },
+  "timeline": [
+    {
+      "year": "2008",
+      "event": "Nano unveiled at Auto Expo, New Delhi"
+    },
+    {
+      "year": "2008",
+      "event": "Tata pulls out of Singur plant"
+    },
+    {
+      "year": "2009",
+      "event": "Nano launched, bookings open"
+    },
+    {
+      "year": "2013",
+      "event": "Ratan Tata calls cheap tag a mistake"
+    },
+    {
+      "year": "2018",
+      "event": "Production dwindles to almost nothing"
+    }
+  ],
+  "image_prompt": "A tiny compact hatchback parked alone on a rain-soaked Indian city street at dusk. A worn scooter leans nearby, wet tarmac reflects warm yellow streetlights, overhead wires and blurred shopfronts sit in the background, and monsoon drizzle fills the air. The mood is nostalgic and quietly melancholic. Late-2000s setting, cinematic photograph. No people, no logos, no text.",
+  "lesson": "Customers do not just buy what a product does. They buy what it says about them.",
+  "caption": "In 2008, the world gasped when Tata Motors unveiled a car priced at just ₹1 lakh. The Nano was a genuine engineering achievement built for families riding four to a scooter. Yet it never took off. The Singur land protests delayed it, a few fire incidents dented trust, and the biggest problem was in plain sight: nobody wanted to drive 'the cheapest car'. Ratan Tata himself later admitted that the cheap label was a mistake. The Nano is a classic case of a great product with the wrong story. Would you have bought a Nano if it had been marketed as a smart city car instead of the cheapest car?",
+  "hashtags": [
+    "businesshistory",
+    "tatanano",
+    "ratantata",
+    "tatamotors",
+    "indianbusiness",
+    "marketingfail",
+    "brandpositioning",
+    "leadershiplessons",
+    "casestudy",
+    "startupindia",
+    "productstrategy",
+    "businessstories",
+    "automobileindustry",
+    "entrepreneurship"
+  ],
+  "sources": [
+    "BBC News coverage of the Tata Nano unveiling and launch (2008-2009)",
+    "The Economic Times reporting on Nano sales and the Singur exit",
+    "Ratan Tata's 2013 remarks on the 'cheapest car' tag, widely reported in Indian media"
+  ]
+}
