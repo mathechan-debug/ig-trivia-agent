@@ -1,0 +1,77 @@
+{
+  "topic_id": "kingfisher-airlines-luxury-crash",
+  "category": "WHAT FAILED",
+  "hook": "India's most glamorous airline flew straight into debt",
+  "subhook": "How Kingfisher's luxury dream became a ₹9,000 crore cautionary tale",
+  "slides": [
+    {
+      "heading": "A flying luxury hotel",
+      "body": "In 2005, Vijay Mallya launched Kingfisher Airlines as India's most glamorous carrier. It offered plush seats, gourmet meals, in-flight entertainment and hand-picked crew. Passengers loved it. But premium service costs serious money every single day."
+    },
+    {
+      "heading": "The Air Deccan bet",
+      "body": "In 2007, Kingfisher bought into Air Deccan, India's pioneering low-cost airline. A widely cited reason was that Deccan's age helped Kingfisher qualify sooner for international routes. It also brought in a no-frills brand that clashed with luxury."
+    },
+    {
+      "heading": "Expanding into a storm",
+      "body": "International flights began in 2008, just as oil prices spiked and the global financial crisis hit. Indian jet fuel was heavily taxed and competition was fierce. The airline kept borrowing to stay aloft."
+    },
+    {
+      "heading": "Grounded for good",
+      "body": "By 2012, salaries went unpaid for months, flights were cancelled and staff went on strike. In October 2012, the aviation regulator suspended its licence. Kingfisher Airlines never flew again."
+    },
+    {
+      "heading": "Why it crashed",
+      "body": "It never turned a profit. Luxury costs met a price-sensitive market, an acquisition muddled the brand, and debt filled every gap. Banks were left chasing roughly ₹9,000 crore, including interest."
+    }
+  ],
+  "stat": {
+    "value": "₹9,000 cr",
+    "label": "Approximate bank debt, including interest, that lenders sought to recover from Kingfisher Airlines"
+  },
+  "timeline": [
+    {
+      "year": "2005",
+      "event": "Kingfisher Airlines takes off"
+    },
+    {
+      "year": "2007",
+      "event": "Buys stake in Air Deccan"
+    },
+    {
+      "year": "2008",
+      "event": "Launches international flights"
+    },
+    {
+      "year": "2012",
+      "event": "Licence suspended, flights stop"
+    },
+    {
+      "year": "2016",
+      "event": "Mallya leaves India for the UK"
+    }
+  ],
+  "image_prompt": "An empty airport apron at dusk with several passenger jets parked and idle, engines covered, no markings visible. Orange evening light, long shadows, a lone baggage cart abandoned on wet tarmac. The mood is quiet, melancholic and stalled, evoking mid-2010s India. No people, no logos, no text.",
+  "lesson": "Glamour is not a business model; growth funded by debt magnifies every mistake.",
+  "caption": "In 2005, Kingfisher Airlines promised Indians a five-star experience in the sky, and for a while it delivered. Then came an acquisition that blurred the brand, an international expansion timed with soaring fuel prices and a global crisis, and a mountain of borrowed money to cover the gaps. By October 2012, the planes were grounded for good and employees were unpaid. Banks would end up chasing roughly ₹9,000 crore, including interest. The airline had loyal fans. It never had a profitable business. Was Kingfisher doomed by its luxury model, or by the way it was financed and managed?",
+  "hashtags": [
+    "businesshistory",
+    "kingfisherairlines",
+    "aviationindia",
+    "leadershiplessons",
+    "businessfailure",
+    "indianbusiness",
+    "startuplessons",
+    "corporatehistory",
+    "debt",
+    "entrepreneurship",
+    "casestudy",
+    "strategy",
+    "businessstories"
+  ],
+  "sources": [
+    "BBC News: Kingfisher Airlines licence suspended (October 2012)",
+    "The Economic Times coverage of Kingfisher Airlines and the bank loan recovery",
+    "Business Standard reporting on the Kingfisher Airlines collapse"
+  ]
+}
