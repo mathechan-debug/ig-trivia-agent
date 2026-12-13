@@ -1,0 +1,74 @@
+{
+  "topic_id": "johnson-and-johnson-tylenol-recall-1982",
+  "category": "WHAT WORKED",
+  "hook": "Why J&J pulled 31 million bottles it didn't poison",
+  "subhook": "A crisis that should have killed a brand ended up saving it",
+  "slides": [
+    {
+      "heading": "A trusted pill turns deadly",
+      "body": "In September 1982, seven people around Chicago died after taking Extra-Strength Tylenol capsules laced with cyanide. Tylenol was America's best-selling painkiller. Someone had tampered with bottles already sitting on store shelves."
+    },
+    {
+      "heading": "The choice nobody expected",
+      "body": "Investigators believed the poisoning happened in stores, not in J&J factories. CEO James Burke still recalled Tylenol capsules nationwide, about 31 million bottles, at a cost of roughly 100 million dollars."
+    },
+    {
+      "heading": "Guided by an old credo",
+      "body": "Burke leaned on the company credo written in 1943, which put customers before shareholders. J&J spoke openly to the press, halted advertising and urged the public not to take Tylenol capsules."
+    },
+    {
+      "heading": "Losing, then winning back",
+      "body": "Tylenol's market share crashed from about 37 percent to around 7 percent. Within weeks, J&J relaunched it in triple-seal tamper-resistant packaging. Within about a year, the brand had recovered most of its lost share."
+    },
+    {
+      "heading": "Why it worked",
+      "body": "Burke treated trust as the real product. By acting faster and bigger than anyone required, J&J looked like a protector, not a suspect. The crisis also made tamper-evident packaging a standard across the industry."
+    }
+  ],
+  "stat": {
+    "value": "31 million",
+    "label": "Tylenol bottles recalled nationwide, though the company was not at fault"
+  },
+  "timeline": [
+    {
+      "year": "1943",
+      "event": "Robert Wood Johnson writes the J&J credo"
+    },
+    {
+      "year": "1982",
+      "event": "Seven deaths in Chicago spark nationwide recall"
+    },
+    {
+      "year": "1982",
+      "event": "Tylenol relaunched in tamper-resistant packaging"
+    },
+    {
+      "year": "1986",
+      "event": "After another poisoning, J&J drops capsules entirely"
+    }
+  ],
+  "image_prompt": "Early 1980s American pharmacy aisle at dusk, rows of plain unlabelled white medicine bottles on metal shelves, one shelf section suddenly empty, cardboard boxes stacked on the floor, flickering fluorescent light, muted browns and creams, grainy film texture, tense and quiet mood, no people, no text, no logos.",
+  "lesson": "When trust is at stake, act faster and bigger than the problem demands.",
+  "caption": "In 1982, someone poisoned Tylenol capsules on store shelves in Chicago, and seven people died. Johnson & Johnson was not at fault, yet CEO James Burke recalled about 31 million bottles across America and took a hit of roughly 100 million dollars. Market share collapsed from about 37 percent to around 7 percent. Experts wrote the brand off. Instead, J&J came back with tamper-resistant packaging and won back most of its customers within about a year. Burke's bet was simple: protect people first, and the business will follow. It is still taught as the gold standard of crisis leadership. Would you have recalled every bottle if it wasn't your fault?",
+  "hashtags": [
+    "businesshistory",
+    "leadership",
+    "crisismanagement",
+    "johnsonandjohnson",
+    "tylenol",
+    "brandtrust",
+    "casestudy",
+    "leadershiplessons",
+    "businessstrategy",
+    "corporatehistory",
+    "ethicsinbusiness",
+    "management",
+    "entrepreneurship",
+    "businessstories"
+  ],
+  "sources": [
+    "The New York Times archive coverage of the 1982 Tylenol poisonings",
+    "FBI history page: The Tylenol Murders",
+    "Harvard Business School case studies on Johnson & Johnson and the Tylenol crisis"
+  ]
+}
