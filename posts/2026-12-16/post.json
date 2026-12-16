@@ -1,78 +1,74 @@
 {
-  "topic_id": "nokia-misses-smartphone-shift",
+  "topic_id": "new-coke-formula-change-1985",
   "category": "WHAT FAILED",
-  "hook": "The phone king that missed the smartphone revolution",
-  "subhook": "How Nokia went from world leader to selling its phone business",
+  "hook": "Coca-Cola's 200,000 taste tests led to disaster",
+  "subhook": "The data said yes. Loyal customers said absolutely not.",
   "slides": [
     {
-      "heading": "The undisputed king of phones",
-      "body": "By 2007, Nokia sold more mobile phones than anyone on earth. In India, a Nokia handset was practically a household member. Its Symbian software ran most of the world's smartphones. Nothing seemed able to touch it."
+      "heading": "Losing the sip test",
+      "body": "By the early 1980s, Coca-Cola's lead over Pepsi was shrinking. Pepsi's televised blind taste tests, the Pepsi Challenge, kept showing that people preferred the sweeter rival. For a nearly 100-year-old icon, it was alarming."
     },
     {
-      "heading": "A new rival changes the game",
-      "body": "In 2007, Apple launched the iPhone, followed by Google's Android. The contest moved from sturdy hardware to software, apps and touchscreens. Nokia kept betting on Symbian, an ageing platform that was slow to adapt."
+      "heading": "A secret project, huge data",
+      "body": "Under a secret effort called Project Kansas, Coca-Cola tested a new, sweeter formula on around 200,000 consumers. In blind tests it beat both Pepsi and the original. The numbers looked conclusive."
     },
     {
-      "heading": "Fear froze the organisation",
-      "body": "Researchers who later interviewed Nokia insiders found a culture of fear. Middle managers, afraid of their bosses, sent up overly optimistic reports. Top leaders feared the iPhone threat but misjudged how far behind Nokia really was. Projects multiplied, but no clear answer emerged in time."
+      "heading": "Killing the original recipe",
+      "body": "On 23 April 1985, the company announced it would replace its 99-year-old recipe with 'New Coke'. The original would be withdrawn completely. Loyal drinkers got no backup and no side-by-side choice."
     },
     {
-      "heading": "The burning platform bet",
-      "body": "In 2011, new CEO Stephen Elop wrote that Nokia stood on a 'burning platform'. He phased out Symbian and chose Microsoft's Windows Phone over Android. Customers and app developers never embraced it at scale."
+      "heading": "Customers revolt",
+      "body": "People hoarded old stock, protest groups formed and the company was flooded with hundreds of thousands of angry calls and letters. Many were not complaining about taste. They felt something personal had been taken away."
     },
     {
-      "heading": "The end of an era",
-      "body": "Market share collapsed as Android and iPhone took over. In 2013, Microsoft agreed to buy Nokia's phone business. Nokia survived by reinventing itself around telecom network equipment, but its phone empire was gone."
+      "heading": "The 79-day retreat",
+      "body": "On 11 July 1985, Coca-Cola announced the original was coming back as 'Coca-Cola Classic'. It soon outsold New Coke, which faded and was renamed Coke II in 1990. The research had measured a sip, not the emotional bond."
     }
   ],
   "stat": {
-    "value": "€5.44bn",
-    "label": "What Microsoft agreed to pay for Nokia's phone business plus a 10-year licence to its patents"
+    "value": "79 days",
+    "label": "Time between New Coke's announcement and Coca-Cola's decision to bring back the original"
   },
   "timeline": [
     {
-      "year": "2007",
-      "event": "Apple launches the first iPhone"
+      "year": "1975",
+      "event": "Pepsi Challenge blind taste tests begin"
     },
     {
-      "year": "2010",
-      "event": "Stephen Elop becomes Nokia's CEO"
+      "year": "1985",
+      "event": "New Coke replaces original formula in April"
     },
     {
-      "year": "2011",
-      "event": "Nokia drops Symbian, partners with Microsoft"
+      "year": "1985",
+      "event": "Original returns as Coca-Cola Classic in July"
     },
     {
-      "year": "2013",
-      "event": "Microsoft agrees to buy Nokia phones"
-    },
-    {
-      "year": "2014",
-      "event": "Microsoft deal completed"
+      "year": "1990",
+      "event": "New Coke renamed Coke II"
     }
   ],
-  "image_prompt": "A cluttered wooden desk drawer pulled open, filled with old candy-bar style mobile phones with physical keypads and tiny monochrome screens, tangled chargers, and a cracked rubber phone case. Soft late-afternoon window light, dust in the air, nostalgic and slightly melancholic mood, shallow depth of field. No faces, no logos, no text.",
-  "lesson": "Market leadership can vanish fast when the rules of the game change and you don't.",
-  "caption": "Remember your first Nokia? For millions of Indians, it was the phone that never died, survived every fall and lasted days on one charge. In 2007, Nokia sold more phones than any company in the world. Then the smartphone era arrived and the game shifted from hardware to software and apps. Nokia stuck with an ageing platform, struggled with internal fear and slow decisions, and later made a big bet on Windows Phone that didn't pay off. By 2013, Microsoft had agreed to buy its phone business. A powerful reminder that yesterday's strengths can become tomorrow's blind spots. Which Nokia phone did you or your family own?",
+  "image_prompt": "A 1980s small-town diner counter in warm afternoon light, unlabelled glass soda bottles lined up beside a chrome napkin dispenser, a half-finished glass of dark cola with melting ice, red vinyl stools, a jukebox glowing softly in the background, nostalgic and slightly melancholic mood, film photography look, no people, no text, no logos.",
+  "lesson": "Data can tell you what customers taste. It cannot always tell you what they feel.",
+  "caption": "In 1985, Coca-Cola did everything 'right'. It ran about 200,000 taste tests. The new formula beat Pepsi. The numbers were clear. So the company scrapped its 99-year-old recipe and launched New Coke. America revolted. People hoarded old bottles, protest groups formed and complaint calls and letters poured in by the hundreds of thousands. Just 79 days later, the company announced the original was coming back as Coca-Cola Classic. The research measured flavour in a single sip. It completely missed the memories, identity and loyalty tied to the brand. Some say it was the worst marketing blunder ever. Others say the comeback made people love Coke even more. Which side are you on: genuine mistake or accidental masterstroke?",
   "hashtags": [
     "businesshistory",
-    "nokia",
+    "newcoke",
+    "cocacola",
+    "marketingfail",
+    "brandstrategy",
+    "consumerbehaviour",
     "leadershiplessons",
-    "businessfailure",
-    "smartphones",
-    "innovation",
-    "disruption",
-    "techhistory",
-    "strategy",
-    "entrepreneurship",
-    "management",
-    "corporatehistory",
     "businessstories",
-    "startupindia"
+    "marketresearch",
+    "branding",
+    "colawars",
+    "startuplessons",
+    "entrepreneurship",
+    "casestudy"
   ],
   "sources": [
-    "Vuori and Huy, 'Distributed Attention and Shared Emotions in the Innovation Process: How Nokia Lost the Smartphone Battle', Administrative Science Quarterly (2016)",
-    "Microsoft press release on acquiring Nokia's Devices & Services business (September 2013)",
-    "Stephen Elop's 'Burning Platform' memo (February 2011), widely published by The Wall Street Journal and others"
+    "The Coca-Cola Company, 'The Real Story of New Coke' (coca-colacompany.com)",
+    "Mark Pendergrast, 'For God, Country and Coca-Cola'",
+    "History.com, 'New Coke debuts' (This Day in History, 23 April 1985)"
   ]
 }
