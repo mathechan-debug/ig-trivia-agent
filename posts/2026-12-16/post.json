@@ -1,0 +1,78 @@
+{
+  "topic_id": "nokia-misses-smartphone-shift",
+  "category": "WHAT FAILED",
+  "hook": "The phone king that missed the smartphone revolution",
+  "subhook": "How Nokia went from world leader to selling its phone business",
+  "slides": [
+    {
+      "heading": "The undisputed king of phones",
+      "body": "By 2007, Nokia sold more mobile phones than anyone on earth. In India, a Nokia handset was practically a household member. Its Symbian software ran most of the world's smartphones. Nothing seemed able to touch it."
+    },
+    {
+      "heading": "A new rival changes the game",
+      "body": "In 2007, Apple launched the iPhone, followed by Google's Android. The contest moved from sturdy hardware to software, apps and touchscreens. Nokia kept betting on Symbian, an ageing platform that was slow to adapt."
+    },
+    {
+      "heading": "Fear froze the organisation",
+      "body": "Researchers who later interviewed Nokia insiders found a culture of fear. Middle managers, afraid of their bosses, sent up overly optimistic reports. Top leaders feared the iPhone threat but misjudged how far behind Nokia really was. Projects multiplied, but no clear answer emerged in time."
+    },
+    {
+      "heading": "The burning platform bet",
+      "body": "In 2011, new CEO Stephen Elop wrote that Nokia stood on a 'burning platform'. He phased out Symbian and chose Microsoft's Windows Phone over Android. Customers and app developers never embraced it at scale."
+    },
+    {
+      "heading": "The end of an era",
+      "body": "Market share collapsed as Android and iPhone took over. In 2013, Microsoft agreed to buy Nokia's phone business. Nokia survived by reinventing itself around telecom network equipment, but its phone empire was gone."
+    }
+  ],
+  "stat": {
+    "value": "€5.44bn",
+    "label": "What Microsoft agreed to pay for Nokia's phone business plus a 10-year licence to its patents"
+  },
+  "timeline": [
+    {
+      "year": "2007",
+      "event": "Apple launches the first iPhone"
+    },
+    {
+      "year": "2010",
+      "event": "Stephen Elop becomes Nokia's CEO"
+    },
+    {
+      "year": "2011",
+      "event": "Nokia drops Symbian, partners with Microsoft"
+    },
+    {
+      "year": "2013",
+      "event": "Microsoft agrees to buy Nokia phones"
+    },
+    {
+      "year": "2014",
+      "event": "Microsoft deal completed"
+    }
+  ],
+  "image_prompt": "A cluttered wooden desk drawer pulled open, filled with old candy-bar style mobile phones with physical keypads and tiny monochrome screens, tangled chargers, and a cracked rubber phone case. Soft late-afternoon window light, dust in the air, nostalgic and slightly melancholic mood, shallow depth of field. No faces, no logos, no text.",
+  "lesson": "Market leadership can vanish fast when the rules of the game change and you don't.",
+  "caption": "Remember your first Nokia? For millions of Indians, it was the phone that never died, survived every fall and lasted days on one charge. In 2007, Nokia sold more phones than any company in the world. Then the smartphone era arrived and the game shifted from hardware to software and apps. Nokia stuck with an ageing platform, struggled with internal fear and slow decisions, and later made a big bet on Windows Phone that didn't pay off. By 2013, Microsoft had agreed to buy its phone business. A powerful reminder that yesterday's strengths can become tomorrow's blind spots. Which Nokia phone did you or your family own?",
+  "hashtags": [
+    "businesshistory",
+    "nokia",
+    "leadershiplessons",
+    "businessfailure",
+    "smartphones",
+    "innovation",
+    "disruption",
+    "techhistory",
+    "strategy",
+    "entrepreneurship",
+    "management",
+    "corporatehistory",
+    "businessstories",
+    "startupindia"
+  ],
+  "sources": [
+    "Vuori and Huy, 'Distributed Attention and Shared Emotions in the Innovation Process: How Nokia Lost the Smartphone Battle', Administrative Science Quarterly (2016)",
+    "Microsoft press release on acquiring Nokia's Devices & Services business (September 2013)",
+    "Stephen Elop's 'Burning Platform' memo (February 2011), widely published by The Wall Street Journal and others"
+  ]
+}
