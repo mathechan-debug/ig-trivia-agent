@@ -1,0 +1,78 @@
+{
+  "topic_id": "hindustan-motors-ambassador-decline",
+  "category": "WHAT FAILED",
+  "hook": "India's king of roads stopped changing. Then it stopped.",
+  "subhook": "How the Ambassador went from waiting lists to a silent factory floor",
+  "slides": [
+    {
+      "heading": "A car with few rivals",
+      "body": "Hindustan Motors launched the Ambassador in 1958, based on Britain's Morris Oxford. Under the licence raj, competition was tightly restricted, with only a handful of models on sale. Buyers waited for years, and the car became the default for officials, taxis and families."
+    },
+    {
+      "heading": "Protection became the strategy",
+      "body": "With guaranteed demand, there was little pressure to innovate. The rounded shape and heavy body stayed largely the same for decades, even as engines were swapped in. With customers having so little choice, there was little incentive to rethink what they wanted."
+    },
+    {
+      "heading": "Then came Maruti",
+      "body": "In 1983, the Maruti 800, built with Suzuki, arrived. It was smaller, lighter, more fuel-efficient and modern. After the 1991 reforms, global carmakers entered India too. Buyers finally had options, and they used them."
+    },
+    {
+      "heading": "Too little, too late",
+      "body": "The Ambassador got minor updates but never a true reinvention. Sales shrank to taxis and government fleets. In 2014, production at the Uttarpara plant near Kolkata was suspended, citing weak demand and a shortage of funds."
+    },
+    {
+      "heading": "Why it really failed",
+      "body": "Its success came from a protected market, not a better product. When the walls came down, it had built no muscle for competition. In 2017, the famous name was sold to Peugeot's parent for ₹80 crore."
+    }
+  ],
+  "stat": {
+    "value": "₹80 crore",
+    "label": "Price at which the iconic Ambassador brand was sold in 2017"
+  },
+  "timeline": [
+    {
+      "year": "1942",
+      "event": "Hindustan Motors founded by the Birla group"
+    },
+    {
+      "year": "1958",
+      "event": "Ambassador car launched in India"
+    },
+    {
+      "year": "1983",
+      "event": "Maruti 800 arrives, changing buyer expectations"
+    },
+    {
+      "year": "2014",
+      "event": "Ambassador production suspended at Uttarpara plant"
+    },
+    {
+      "year": "2017",
+      "event": "Brand sold to Peugeot maker Groupe PSA"
+    }
+  ],
+  "image_prompt": "A rounded, vintage white 1960s-style sedan parked alone beside a crumbling colonial building on a quiet Kolkata lane at dawn. Soft golden mist, wet cobblestones, fallen leaves on the bonnet, a rusting factory gate in the blurred background. Nostalgic, melancholic mood, film-grain texture. No people, no logos, no text or signage.",
+  "lesson": "A protected market can hide a weak product. Build for competition before competition arrives.",
+  "caption": "For decades, the Ambassador was not just a car. It was India on wheels: ministers, taxis, weddings, family trips. People waited years to buy one. But that dominance came from a market with very little competition. When Maruti arrived in 1983 and liberalisation followed in 1991, buyers discovered what they had been missing. The Ambassador barely changed. In 2014, production stopped, and in 2017 the name was sold for ₹80 crore. Its story is a reminder that loyalty built on lack of choice is not loyalty at all. Which brand today do you think is coasting on a protected position, and could be next?",
+  "hashtags": [
+    "BusinessHistory",
+    "Ambassador",
+    "HindustanMotors",
+    "IndianBusiness",
+    "LeadershipLessons",
+    "BusinessFailure",
+    "Maruti800",
+    "LicenceRaj",
+    "Innovation",
+    "Strategy",
+    "AutomobileHistory",
+    "Kolkata",
+    "StartupLessons",
+    "Entrepreneurship"
+  ],
+  "sources": [
+    "BBC News: India's iconic Ambassador car stops production (2014)",
+    "Reuters / The Economic Times: Peugeot maker PSA buys Ambassador brand for ₹80 crore (2017)",
+    "Wikipedia: Hindustan Ambassador"
+  ]
+}
