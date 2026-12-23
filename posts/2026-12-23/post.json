@@ -1,0 +1,74 @@
+{
+  "topic_id": "satyam-accounting-scandal-2009",
+  "category": "WHAT FAILED",
+  "hook": "The ₹5,000 crore that never existed",
+  "subhook": "How India's celebrated IT star hid a giant hole for years",
+  "slides": [
+    {
+      "heading": "India's IT darling",
+      "body": "Founded in Hyderabad in 1987, Satyam Computer Services grew into one of India's biggest IT firms. It was listed in New York, served global clients and was praised as a model of good governance."
+    },
+    {
+      "heading": "The deal that raised alarms",
+      "body": "In December 2008, Satyam's board approved buying two Maytas companies, run by founder B. Ramalinga Raju's family, for about $1.6 billion. Investors revolted, and the deal was scrapped within hours."
+    },
+    {
+      "heading": "Riding a tiger",
+      "body": "On 7 January 2009, Raju wrote to the board confessing that profits had been inflated for years. Over ₹5,000 crore of cash on the books did not exist. It was like riding a tiger, he wrote."
+    },
+    {
+      "heading": "The rescue",
+      "body": "Shares crashed about 78% in a single day. The government replaced the board. The new directors ran an auction, and Tech Mahindra won the auction in April 2009 and took control, saving thousands of jobs."
+    },
+    {
+      "heading": "Why it collapsed",
+      "body": "The watchdogs failed. Auditors did not properly verify bank balances, and independent directors approved a family-linked deal. A small gap, covered up year after year, grew too large to hide."
+    }
+  ],
+  "stat": {
+    "value": "₹5,040 cr",
+    "label": "Cash and bank balances on Satyam's books that did not exist"
+  },
+  "timeline": [
+    {
+      "year": "1987",
+      "event": "Satyam founded in Hyderabad"
+    },
+    {
+      "year": "2008",
+      "event": "Investors revolt over Maytas deal"
+    },
+    {
+      "year": "2009",
+      "event": "Raju confesses; Tech Mahindra takes control"
+    },
+    {
+      "year": "2015",
+      "event": "Hyderabad court convicts Raju and others"
+    }
+  ],
+  "image_prompt": "An empty corporate boardroom in a Hyderabad office tower at dusk, late 2000s. A long polished table, leather chairs pushed back, a single sealed envelope on the table, stacks of ledgers and files, a computer monitor glowing in the corner. Warm sodium streetlight through tall glass windows, quiet tense mood. No people, no logos, no text.",
+  "lesson": "A small lie hidden every year does not stay small. Transparency is cheaper than a cover-up.",
+  "caption": "In January 2009, one letter shook Indian business. Satyam's founder admitted that over ₹5,000 crore of cash on the company's books simply did not exist. The company had won governance praise, was listed in New York and was trusted by global clients. Yet auditors, independent directors and investors missed it for years. The trigger was a family-linked acquisition that investors rejected within hours. Within days the government stepped in and a new board took charge, and within months Tech Mahindra rescued the business. The scandal changed how India looks at audits and board oversight. Who do you think carries the most blame when a fraud this big goes unnoticed: founders, auditors or the board?",
+  "hashtags": [
+    "businesshistory",
+    "satyam",
+    "corporategovernance",
+    "leadershiplessons",
+    "indianbusiness",
+    "businessfailure",
+    "ethicsinbusiness",
+    "accounting",
+    "techmahindra",
+    "hyderabad",
+    "itindustry",
+    "casestudy",
+    "startupindia",
+    "businessstories"
+  ],
+  "sources": [
+    "BBC News coverage of Satyam founder's confession, January 2009",
+    "US SEC press release on Satyam and PwC India fraud settlements, April 2011",
+    "SEBI order against B. Ramalinga Raju and others, July 2014"
+  ]
+}
