@@ -1,0 +1,74 @@
+{
+  "topic_id": "satyam-accounting-fraud-2009",
+  "category": "WHAT FAILED",
+  "hook": "The Indian IT giant built on fake cash",
+  "subhook": "How one founder's letter exposed a ₹5,040 crore hole overnight",
+  "slides": [
+    {
+      "heading": "A darling of Indian IT",
+      "body": "Founded in Hyderabad in 1987, Satyam Computer Services grew into one of India's top four IT companies, serving hundreds of global clients. Investors, employees and analysts trusted its steady, impressive numbers."
+    },
+    {
+      "heading": "The decision: hide the gap",
+      "body": "For years, founder and chairman B. Ramalinga Raju inflated profits. A small gap between real and reported earnings grew year after year. To keep the share price high, the books showed cash the company simply did not have."
+    },
+    {
+      "heading": "The Maytas deal backfires",
+      "body": "In December 2008, Satyam's board approved buying two Maytas companies, linked to Raju's family, for about $1.6 billion. Investors smelt something wrong. Within hours, the backlash forced the board to scrap the deal."
+    },
+    {
+      "heading": "Riding a tiger",
+      "body": "On 7 January 2009, Raju resigned with a letter admitting ₹5,040 crore of non-existent cash and bank balances. He wrote it was like riding a tiger, not knowing how to get off without being eaten."
+    },
+    {
+      "heading": "Why it went so wrong",
+      "body": "One small lie needed bigger lies to cover it. Auditors and the board failed to question numbers that looked too good. The government replaced the board, and Tech Mahindra won the company at auction months later."
+    }
+  ],
+  "stat": {
+    "value": "₹5,040 cr",
+    "label": "Fictitious cash and bank balances Raju admitted to in his 2009 letter"
+  },
+  "timeline": [
+    {
+      "year": "1987",
+      "event": "Satyam Computer Services founded in Hyderabad"
+    },
+    {
+      "year": "2008",
+      "event": "Maytas acquisition announced, then scrapped"
+    },
+    {
+      "year": "2009",
+      "event": "Raju confesses fraud; Tech Mahindra buys Satyam"
+    },
+    {
+      "year": "2015",
+      "event": "Court convicts Raju and others"
+    }
+  ],
+  "image_prompt": "A dim corporate boardroom at night, an empty leather chair at the head of a long polished table, a single blank sheet of paper and a fountain pen under a desk lamp, stacks of thick ledgers with plain unmarked covers, city lights glowing through tall glass windows, tense and quiet mood, cool blue and amber tones.",
+  "lesson": "A small lie in the books never stays small. It compounds until it consumes everything.",
+  "caption": "In January 2009, one of India's most admired IT companies was brought down by a confession letter. Satyam's founder and chairman B. Ramalinga Raju admitted that ₹5,040 crore of the cash on its books did not exist. What began as a small gap between real and reported profits grew year after year, until a failed $1.6 billion deal with family-linked firms made investors suspicious. Raju called it riding a tiger. The scandal shook Indian markets, led to tougher governance rules and ended with Tech Mahindra rescuing the company. The real lesson? Fraud rarely starts big. It starts with one number nobody questions. Do you think auditors and independent directors should face the same punishment as the founders?",
+  "hashtags": [
+    "businesshistory",
+    "satyam",
+    "corporategovernance",
+    "leadershiplessons",
+    "indianbusiness",
+    "businessfailure",
+    "ethicsinbusiness",
+    "corporatefraud",
+    "itindustry",
+    "hyderabad",
+    "techmahindra",
+    "businessstories",
+    "startupindia",
+    "financehistory"
+  ],
+  "sources": [
+    "B. Ramalinga Raju's resignation letter to the Satyam board, 7 January 2009 (reproduced in The Economic Times and The Hindu)",
+    "SEBI final order in the matter of Satyam Computer Services Ltd, July 2014",
+    "BBC News, 'Satyam chief admits huge fraud', January 2009"
+  ]
+}
