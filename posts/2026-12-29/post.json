@@ -1,0 +1,78 @@
+{
+  "topic_id": "coca-cola-new-coke-1985",
+  "category": "WHAT FAILED",
+  "hook": "Coca-Cola Changed Its Formula. Customers Revolted.",
+  "subhook": "200,000 taste tests said yes. Millions of loyal drinkers said absolutely not.",
+  "slides": [
+    {
+      "heading": "Losing the Pepsi Challenge",
+      "body": "By the early 1980s, Coca-Cola was losing ground. Pepsi's televised blind taste tests, the Pepsi Challenge, kept showing that people preferred the sweeter rival. Coke's share of the American cola market had been slipping for years."
+    },
+    {
+      "heading": "The Unthinkable Decision",
+      "body": "Coca-Cola ran about 200,000 taste tests on a sweeter new formula. It beat both Pepsi and the original Coke. Management then decided to do the unthinkable and retire the 99-year-old recipe entirely."
+    },
+    {
+      "heading": "April 1985: The Big Switch",
+      "body": "On 23 April 1985, CEO Roberto Goizueta unveiled New Coke, and the original was pulled from shelves. Within weeks, the company was flooded with angry calls and letters. Some fans stockpiled cases of the old drink."
+    },
+    {
+      "heading": "Taste Was Never the Point",
+      "body": "The tests measured a single sip, not a lifelong habit. People were not asked how they would feel about losing the original. Coke stood for memory, identity and Americana. Changing it felt like a betrayal, not an upgrade."
+    },
+    {
+      "heading": "The 79-Day U-Turn",
+      "body": "On 11 July 1985, the company brought back the original as Coca-Cola Classic. Sales recovered, and Classic soon outsold New Coke. The humbled giant learnt how deeply customers felt they owned its brand."
+    }
+  ],
+  "stat": {
+    "value": "79 days",
+    "label": "How long Coca-Cola lasted before bringing back the original formula"
+  },
+  "timeline": [
+    {
+      "year": "1886",
+      "event": "Coca-Cola first created in Atlanta"
+    },
+    {
+      "year": "1975",
+      "event": "Pepsi launches its blind taste Challenge"
+    },
+    {
+      "year": "1985",
+      "event": "New Coke launched, original formula withdrawn"
+    },
+    {
+      "year": "1985",
+      "event": "Original returns as Coca-Cola Classic"
+    },
+    {
+      "year": "1990",
+      "event": "New Coke quietly renamed Coke II"
+    }
+  ],
+  "image_prompt": "A 1980s American roadside diner counter in warm afternoon light, rows of unlabelled glass bottles of dark cola lined up on a chrome counter, a half-empty glass with melting ice, red vinyl stools, a wall telephone off its hook, nostalgic and slightly tense mood, film-grain photographic style, no people, no text, no logos.",
+  "lesson": "Data shows what customers taste; it rarely reveals what they feel about what you take away.",
+  "caption": "In 1985, the world's most famous drink changed its recipe. On paper, it was a smart move. Coca-Cola had run around 200,000 taste tests, and the new, sweeter formula beat both Pepsi and the original. Then came the backlash: angry calls, furious letters and people hoarding the old drink. Just 79 days later, the company reversed course and brought back Coca-Cola Classic. The research had measured flavour, but it missed loyalty, nostalgia and identity. Customers were not buying a taste. They were buying a memory. Which brand would you be furious to see changed forever?",
+  "hashtags": [
+    "businesshistory",
+    "newcoke",
+    "cocacola",
+    "brandstrategy",
+    "marketingfail",
+    "leadershiplessons",
+    "businessstories",
+    "consumerbehaviour",
+    "brandloyalty",
+    "marketresearch",
+    "entrepreneurship",
+    "startupindia",
+    "casestudy",
+    "marketingstrategy"
+  ],
+  "sources": [
+    "The Coca-Cola Company, 'The Real Story of New Coke' (coca-colacompany.com)",
+    "Mark Pendergrast, 'For God, Country and Coca-Cola' (book)",
+    "History.com, 'Coca-Cola Changes Its Formula' (This Day in History, 23 April 1985)"
+  ]
+}
