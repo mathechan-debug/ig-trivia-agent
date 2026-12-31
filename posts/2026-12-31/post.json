@@ -1,0 +1,74 @@
+{
+  "topic_id": "coca-cola-new-coke-1985",
+  "category": "WHAT FAILED",
+  "hook": "Coca-Cola changed its secret formula. America revolted.",
+  "subhook": "The 1985 taste-test win that became one of marketing's most famous blunders.",
+  "slides": [
+    {
+      "heading": "Pepsi Was Catching Up",
+      "body": "By the early 1980s, Coca-Cola's lead over Pepsi was shrinking. The 'Pepsi Challenge' blind taste tests kept showing that people favoured the sweeter rival. In Atlanta, executives began to fear the problem was the drink itself."
+    },
+    {
+      "heading": "The Biggest Taste Test Ever",
+      "body": "Coca-Cola ran around 200,000 taste tests on a new, sweeter formula. It beat both the old Coke and Pepsi. So on 23 April 1985, the company retired its 99-year-old recipe and launched 'New Coke'."
+    },
+    {
+      "heading": "Then America Revolted",
+      "body": "Angry calls and letters poured in by the hundreds of thousands. Protest groups formed, loyal fans stockpiled the old drink and bottlers pleaded with headquarters to reverse course. A business decision had become a national grievance."
+    },
+    {
+      "heading": "A U-Turn in 79 Days",
+      "body": "On 11 July 1985, the company announced the original formula would return as 'Coca-Cola Classic'. The reversal made front-page news across the country. The classic drink recovered strongly, while New Coke slowly faded from shelves."
+    },
+    {
+      "heading": "What the Tests Missed",
+      "body": "The research measured a single sip, not decades of habit, memory and identity. Some testers warned they would be upset if the original disappeared, but that signal was drowned out by the taste scores. Coca-Cola had tested the taste, but underestimated the attachment."
+    }
+  ],
+  "stat": {
+    "value": "79 days",
+    "label": "How long Coca-Cola lasted before announcing the return of its original formula"
+  },
+  "timeline": [
+    {
+      "year": "1886",
+      "event": "Coca-Cola first sold in Atlanta"
+    },
+    {
+      "year": "1975",
+      "event": "Pepsi Challenge blind taste tests begin"
+    },
+    {
+      "year": "1985",
+      "event": "New Coke launched, original recipe retired"
+    },
+    {
+      "year": "1985",
+      "event": "Original returns as Coca-Cola Classic"
+    }
+  ],
+  "image_prompt": "A 1980s American roadside diner counter in warm afternoon light, two unlabelled glass bottles of dark fizzy cola side by side on a chrome-edged counter, condensation on the glass, a half-empty tumbler with ice, vinyl stools, soft retro colours, nostalgic and slightly tense mood, shallow depth of field, no people, no text.",
+  "lesson": "Data can tell you what people prefer in a sip, not what they truly love.",
+  "caption": "In 1985, Coca-Cola did everything 'right'. It ran around 200,000 taste tests, and the new formula won. So it replaced a 99-year-old recipe with New Coke. America hit back with hundreds of thousands of angry calls and letters, protests and panic buying of the old drink. Just 79 days later, the company announced the original was coming back as Coca-Cola Classic. The lesson still matters for every brand today: research can measure preference, but loyalty is built on memory, habit and identity. Change the product people love without understanding that, and the numbers will mislead you. Can you think of a brand that changed something you loved, and did you forgive it?",
+  "hashtags": [
+    "businesshistory",
+    "leadership",
+    "marketingfail",
+    "newcoke",
+    "cocacola",
+    "brandstrategy",
+    "marketresearch",
+    "businesslessons",
+    "entrepreneurship",
+    "consumerbehaviour",
+    "branding",
+    "casestudy",
+    "productstrategy",
+    "marketingstrategy"
+  ],
+  "sources": [
+    "The Coca-Cola Company, 'The Real Story of New Coke' (official company history)",
+    "Thomas Oliver, 'The Real Coke, the Real Story' (1986)",
+    "Mark Pendergrast, 'For God, Country and Coca-Cola'"
+  ]
+}
